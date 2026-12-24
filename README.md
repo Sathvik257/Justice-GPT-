@@ -1,3 +1,5 @@
+> **Project versions** · For the featured deployment and current documentation, see [Justice GPT](https://github.com/Sathvik257/Justice-GPT). The instructions below apply to this separate version.
+
 # ⚖️ Justice GPT
 
 **Justice-GPT** is an AI-powered legal assistant that helps users identify relevant Indian Penal Code (IPC) sections based on textual crime descriptions. It leverages large language models like Google Gemini to provide legal reasoning, explanations, and references in plain language.
